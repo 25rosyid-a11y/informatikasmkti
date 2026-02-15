@@ -1,0 +1,2 @@
+# informatikasmkti
+kasir caffe
